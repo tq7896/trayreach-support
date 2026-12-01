@@ -1,0 +1,11 @@
+/* Color-only skin for the existing support-site layout. */
+:root { color-scheme: light dark; }
+body, .markdown-body { background-color: #f8f3e9; color: #22352b; }
+.markdown-body a { color: #345c4b; }
+.markdown-body h1, .markdown-body h2, .markdown-body h3 { color: #345c4b; border-color: #d2d9ce; }
+.markdown-body blockquote { color: #54685b; border-color: #cc784e; }
+@media (prefers-color-scheme: dark) {
+  body, .markdown-body { background-color: #1e2924; color: #f4f0e7; }
+  .markdown-body a, .markdown-body h1, .markdown-body h2, .markdown-body h3 { color: #90bda5; border-color: #526457; }
+  .markdown-body blockquote { color: #b8c7bc; border-color: #e6a17e; }
+}

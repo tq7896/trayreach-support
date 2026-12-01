@@ -1,6 +1,7 @@
 ---
 layout: default
-title: TrayReach Support
+title: TrayReach — App Launcher & Desktop Organizer
+description: Launch apps, access file and folder shortcuts, and organize selected files on your Mac.
 lang: en
 ---
 
